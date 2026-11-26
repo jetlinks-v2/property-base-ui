@@ -38,6 +38,24 @@
         ],
         "buttons": [
           {
+            "id": "view",
+            "name": "查看",
+            "i18nMessages": {
+              "zh_CN": "查看",
+              "zh": "查看",
+              "en_US": "View",
+              "en": "View"
+            },
+            "permissions": [
+              {
+                "permission": "property-organization",
+                "actions": [
+                  "query"
+                ]
+              }
+            ]
+          },
+          {
             "id": "save",
             "name": "标注类型",
             "i18nMessages": {
@@ -141,6 +159,24 @@
         ],
         "buttons": [
           {
+            "id": "view",
+            "name": "查看",
+            "i18nMessages": {
+              "zh_CN": "查看",
+              "zh": "查看",
+              "en_US": "View",
+              "en": "View"
+            },
+            "permissions": [
+              {
+                "permission": "property-user",
+                "actions": [
+                  "query"
+                ]
+              }
+            ]
+          },
+          {
             "id": "save",
             "name": "标注身份",
             "i18nMessages": {
@@ -206,6 +242,36 @@
           }
         ],
         "buttons": [
+          {
+            "id": "view",
+            "name": "查看",
+            "i18nMessages": {
+              "zh_CN": "查看",
+              "zh": "查看",
+              "en_US": "View",
+              "en": "View"
+            },
+            "permissions": [
+              {
+                "permission": "property-house",
+                "actions": [
+                  "query"
+                ]
+              },
+              {
+                "permission": "property-space",
+                "actions": [
+                  "query"
+                ]
+              },
+              {
+                "permission": "property-dictionary",
+                "actions": [
+                  "query"
+                ]
+              }
+            ]
+          },
           {
             "id": "save",
             "name": "保存",
@@ -322,6 +388,42 @@
         ],
         "buttons": [
           {
+            "id": "view",
+            "name": "查看",
+            "i18nMessages": {
+              "zh_CN": "查看",
+              "zh": "查看",
+              "en_US": "View",
+              "en": "View"
+            },
+            "permissions": [
+              {
+                "permission": "property-customer",
+                "actions": [
+                  "query"
+                ]
+              },
+              {
+                "permission": "property-space",
+                "actions": [
+                  "query"
+                ]
+              },
+              {
+                "permission": "property-dictionary",
+                "actions": [
+                  "query"
+                ]
+              },
+              {
+                "permission": "property-house",
+                "actions": [
+                  "query"
+                ]
+              }
+            ]
+          },
+          {
             "id": "save",
             "name": "保存",
             "i18nMessages": {
@@ -413,6 +515,24 @@
           }
         ],
         "buttons": [
+          {
+            "id": "view",
+            "name": "查看",
+            "i18nMessages": {
+              "zh_CN": "查看",
+              "zh": "查看",
+              "en_US": "View",
+              "en": "View"
+            },
+            "permissions": [
+              {
+                "permission": "property-dictionary",
+                "actions": [
+                  "query"
+                ]
+              }
+            ]
+          },
           {
             "id": "save",
             "name": "保存",
