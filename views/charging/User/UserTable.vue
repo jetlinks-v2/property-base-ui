@@ -23,7 +23,7 @@ const columns = computed(() => [
   { title: t(k + 'organization'), dataIndex: 'organization', scopedSlots: true, width: 180 },
   { title: t(k + 'organizationPath'), dataIndex: 'organizationPath', scopedSlots: true, width: 320, ellipsis: true },
   { title: t(k + 'identity'), dataIndex: 'identities', scopedSlots: true, width: 165 },
-  { title: t(k + 'status'), dataIndex: 'status', scopedSlots: true, width: 110 },
+  { title: t(k + 'status'), dataIndex: 'status', scopedSlots: true, width: 130 },
   { title: t(k + 'actions'), dataIndex: 'actions', scopedSlots: true, width: 160, fixed: 'right' }
 ])
 </script>

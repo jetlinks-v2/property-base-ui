@@ -51,7 +51,7 @@ const columns = computed(() => [
   { title: t(k + 'spacePath'), dataIndex: 'fullName', width: 320, ellipsis: true, columnEmpty: '—' },
   { title: t(k + 'completed'), dataIndex: 'completed', scopedSlots: true, width: 110 },
   { title: t(k + 'houseType'), dataIndex: 'houseType', scopedSlots: true, width: 110 },
-  { title: t(k + 'houseState'), dataIndex: 'houseState', scopedSlots: true, width: 110 },
+  { title: t(k + 'houseState'), dataIndex: 'houseState', scopedSlots: true, width: 130 },
   { title: t(k + 'billingArea'), dataIndex: 'billingArea', width: 130, columnEmpty: '—' },
   { title: t(k + 'actions'), dataIndex: 'actions', scopedSlots: true, width: 280 }
 ])

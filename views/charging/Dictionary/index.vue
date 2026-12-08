@@ -49,7 +49,7 @@ const columns = computed(() => [
   { title: t(k + 'itemValue'), dataIndex: 'value', width: 160 },
   { title: t(k + 'sortIndex'), dataIndex: 'sortIndex', width: 80 },
   { title: t(k + 'description'), dataIndex: 'description', ellipsis: true, width: 220 },
-  { title: t(k + 'status'), dataIndex: 'enabled', scopedSlots: true, width: 110 },
+  { title: t(k + 'status'), dataIndex: 'enabled', scopedSlots: true, width: 130 },
   { title: t(k + 'actions'), dataIndex: 'actions', scopedSlots: true, width: 170 }
 ])
 const selectType = (keys: (string | number)[]) => {
