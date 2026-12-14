@@ -1,5 +1,8 @@
 {
   "PropertyBase": {
+    "service": "Property services",
+    "phone": "Property service phone",
+    "leaveHouse": "Discard changes to the house record?",
     "name": "Property basic management"
   },
   "OrganizationType": {

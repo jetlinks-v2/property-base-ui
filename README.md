@@ -52,3 +52,9 @@ docs/                引用文档
 上传和保存合并为 `PUT /property/organization/{id}/project-seal?version=...`，multipart 字段为 `file`；移除使用同路径 DELETE 并携带当前版本。两者需要既有 `seal` 动作和组织资产写权限，版本冲突刷新详情，不自动重试。PNG/JPEG 限制为 2MB，由后端校验真实格式及最大 4096×4096 像素；组织只保存后端上传得到的文件引用。文件传输复用现有公共文件服务，不修改 SaaS 平台代码或数据。
 
 验证入口：`tests/project-seal.test.mjs` 覆盖上传/移除请求契约、权限、文件限制、版本冲突和切换组织时迟到响应隔离；实际联调还须基础服务配置可达的 `property.files.server-id` 并具备现有项目章维护权限，不通过重建平台菜单或扩大授权绕过。
+
+## 在空间管理中维护物业资料
+
+`register.ts` 为主体的 `propertyService.phone` 提供展示控件，普通编辑仍由公共表单处理。管理员或模块安装配置在 `space` 目标上定义该组，并选择实际需要的分类。没有实例字段时不生成输入框，也不会自动创建房屋档案。
+
+独立房屋资料由后端按项目、空间和数据权限返回 `providerId=property-base`、`profileKey=house` 的资料入口。仅当 `record` 明确指向项目组织 `{type: "org", id: projectId}` 且主体是当前空间时，`HouseProfile.vue` 才会提供入口。沿用 `useHouseEditor` 和 `charging/Space:save`，保存使用原 `version`。后端须复核项目绑定及授权。缺少该来源时不会从树根或本地缓存推断项目。
