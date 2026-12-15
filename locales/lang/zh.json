@@ -1,5 +1,8 @@
 {
   "PropertyBase": {
+    "service": "物业服务",
+    "phone": "物业服务电话",
+    "leaveHouse": "放弃正在编辑的房屋资料？",
     "name": "物业基础管理"
   },
   "OrganizationType": {
