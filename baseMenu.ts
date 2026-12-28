@@ -1,6 +1,10 @@
 import baseMenu from './baseMenu.json'
 
+export const PROPERTY_BASE_APP_ID = 'property-base'
+
 type MenuItem = {
+  owner?: string
+  appId?: string
   children?: MenuItem[]
   [key: string]: unknown
 }
@@ -10,6 +14,7 @@ type MenuItem = {
 const handleMenu = (items: MenuItem[]): MenuItem[] =>
   items.map((item) => ({
     ...item,
+    ...(item.owner === 'app' ? { appId: PROPERTY_BASE_APP_ID } : {}),
     children: item.children ? handleMenu(item.children) : undefined,
     runtime: true
   }))

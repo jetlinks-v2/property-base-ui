@@ -396,5 +396,9 @@
     "removed": "Project seal deleted for {name}",
     "saveFailed": "Could not save the project seal. Please retry.",
     "imageFailed": "Image unavailable"
+  },
+  "PropertyBaseSubscribedApp": {
+    "name": "Property Base",
+    "desc": "Customer archives, property spaces and master configuration"
   }
 }

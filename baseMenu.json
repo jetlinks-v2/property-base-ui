@@ -5,6 +5,7 @@
     "name": "物业基础管理",
     "url": "/charging/basic",
     "owner": "app",
+    "appId": "property-base",
     "sortIndex": 71,
     "i18nMessages": {
       "name": {
@@ -22,6 +23,7 @@
         "name": "组织配置",
         "url": "/charging/basic/organizations",
         "owner": "app",
+        "appId": "property-base",
         "sortIndex": 1,
         "i18nMessages": {
           "name": {
@@ -143,6 +145,7 @@
         "name": "用户管理",
         "url": "/charging/basic/users",
         "owner": "app",
+        "appId": "property-base",
         "sortIndex": 2,
         "i18nMessages": {
           "name": {
@@ -219,6 +222,7 @@
         "name": "空间管理",
         "url": "/charging/basic/spaces",
         "owner": "app",
+        "appId": "property-base",
         "sortIndex": 3,
         "i18nMessages": {
           "name": {
@@ -360,6 +364,7 @@
         "name": "客户管理",
         "url": "/charging/basic/customers",
         "owner": "app",
+        "appId": "property-base",
         "sortIndex": 4,
         "i18nMessages": {
           "name": {
@@ -500,6 +505,7 @@
         "name": "字典配置",
         "url": "/charging/basic/dictionaries",
         "owner": "app",
+        "appId": "property-base",
         "sortIndex": 5,
         "i18nMessages": {
           "name": {

@@ -397,5 +397,9 @@
     "removed": "“{name}”的项目章已删除",
     "saveFailed": "项目章保存失败，请稍后重试。",
     "imageFailed": "图片加载失败"
+  },
+  "PropertyBaseSubscribedApp": {
+    "name": "智慧物业",
+    "desc": "客户档案、房产空间与基础配置"
   }
 }
